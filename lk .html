@@ -1,0 +1,94 @@
+
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Ahmed Dev</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="fj.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a class="brand" href="#">Ahmed mohamed</a>
+      <ul class="nav-links">
+        <li><a href="#home-images">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="mode-btn" onclick="toggleMode()" id="modeBtn">🌙</button></li>
+        <li><button class="lang-btn" onclick="toggleLanguage()" id="langBtn">EN</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="container">
+      <h1 id="typing"></h1>
+      <p id="heroText">موقع جذاب وأنيق بتجربة مستخدم رائعة 🔥</p>
+    </div>
+  </section>
+
+  <!-- Home Images -->
+  <section class="container" id="home-images">
+    <img src="images.jfif" alt="صورة 1">
+    <img src="images (3).jfif" alt="صورة 2">
+    <img src="images (2).jfif" alt="صورة 3">
+  </section>
+
+  <!-- About -->
+  <section class="container" id="about">
+    <div class="about-row">
+      <div class="about-img">
+        <img src="WhatsApp Image 2026-03-30 at 7.57.25 PM.jpeg" class="profile-img">
+      </div>
+      <div class="about-text">
+        <h2 id="aboutTitle">من أنا؟</h2>
+        <p id="aboutP1">أنا أحمد محمد فوزي ، مطور مواقع ومهتم بالبرمجة والاختراق الأخلاقي.</p>
+        <p id="aboutP2">بحب أتعلم وأطور نفسي كل يوم وأبني مشاريع قوية 🔥</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="container" id="skills">
+    <h2 id="skillsTitle">المهارات</h2>
+    <div class="skills-row">
+      <div class="card">
+        <h4 id="skill1Title">HTML & CSS</h4>
+        <p id="skill1Desc">تصميم مواقع احترافية</p>
+      </div>
+      <div class="card">
+        <h4 id="skill2Title">JavaScript</h4>
+        <p id="skill2Desc">تفاعل وحركات في الموقع</p>
+      </div>
+      <div class="card">
+        <h4 id="skill3Title">Security</h4>
+        <p id="skill3Desc">أساسيات الحماية</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="container" id="contact">
+    <h2 id="contactTitle">تواصل معي 📩</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="name" placeholder="اسمك" required>
+      <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+      <textarea id="message" rows="5" placeholder="اكتب رسالتك..." required></textarea>
+      <button type="submit" id="sendBtn">إرسال</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Ahmed</p>
+  </footer>
+
+  <script src="dl.js"></script>
+</body>
+</html>
+</body>
+</html>
